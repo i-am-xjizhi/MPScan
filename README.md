@@ -182,15 +182,10 @@
 | | | • 结果可视化展示，支持代码上下文预览与 CSV 导出。 |
 
 ---
-
 ## 💬 互动交流
 欢迎加入我们的安全技术交流群，与开发者和安全研究人员一起讨论安全工具的使用、漏洞挖掘等话题！
 
 ### 🤝 加入技术交流群
-- 微信群（推荐）
-
-![微信群](https://github.com/user-attachments/assets/129399c3-272f-48f2-ad68-2080c7357b22)
-
 - ➕V：xjizhi_run 进入GG安全交流群（**交流群超200人需要人工邀请，扫码+V时请备注：进群**）
 - 微信二维码
 
@@ -199,3 +194,17 @@
 ### 📧 联系方式
 如有任何问题或建议，也可以通过以下方式联系：
 - **GitHub Issues**: [提交 Issue](https://github.com/i-am-xjizhi/MPScan/issues)
+
+---
+
+## 💖 Star History
+
+<a href="https://www.star-history.com/?type=date&repos=i-am-xjizhi/MPScan">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=i-am-xjizhi/MPScan&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=i-am-xjizhi/MPScan&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=i-am-xjizhi/MPScan&type=Date" />
+  </picture>
+</a>
+
+
